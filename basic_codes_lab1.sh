@@ -1,4 +1,4 @@
-x="Mudasir"
+x="Mizba"
 y=1
 echo "Hello $x"
 
